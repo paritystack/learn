@@ -1,0 +1,18 @@
+Your Scratch Project Link
+=========================
+
+Once you create your Endless Runner game on Scratch, paste the link here!
+
+Example: https://scratch.mit.edu/projects/123456789/
+
+My Project Link:
+________________
+
+
+High Score (Distance): ________
+
+Number of Parallax Layers: ________
+
+Favorite Power-Up: ________
+
+Remember to save this file after adding your link!
